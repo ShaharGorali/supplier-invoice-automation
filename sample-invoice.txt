@@ -1,0 +1,6 @@
+Fake sample invoice for testing. Not a real business.
+Supplier: Example Wine Imports Ltd
+Invoice number: INV-1001
+Date: 01/06/2026
+Total including VAT: 1180.00
+VAT 18%: 180.00
