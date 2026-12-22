@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 invoices/
 *.pdf
+credentials.json.DS_Store
